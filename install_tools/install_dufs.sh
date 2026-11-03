@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${DUFS_VERSION:-0.45.0}"
+VERSION="${DUFS_VERSION:-0.47.0}"
 BIN_DIR="${BIN_DIR:-$HOME/bin}"
 
 # Detect OS and architecture to build target triple
