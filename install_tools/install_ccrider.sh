@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${CCRIDER_VERSION:-1.12.0}"
+VERSION="${CCRIDER_VERSION:-1.21.0}"
 BIN_DIR="${BIN_DIR:-$HOME/bin}"
 
 # Detect OS and architecture
